@@ -27555,7 +27555,6 @@ ivorian
 ivory
 iwis
 ixia
-ixion
 ixtle
 iyyar
 izard
@@ -57467,7 +57466,6 @@ xerox
 xerxes
 xhosa
 xian
-xiii
 ximenes
 xiphisternum
 xmas
