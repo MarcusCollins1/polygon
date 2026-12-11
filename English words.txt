@@ -42404,6 +42404,7 @@ react
 reactance
 reactant
 reactionary
+read
 readability
 readable
 readably
@@ -51403,6 +51404,7 @@ teen
 teenage
 teenager
 teeny
+teepee
 tees
 teeter
 teethe
